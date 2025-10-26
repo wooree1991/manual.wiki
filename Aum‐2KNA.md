@@ -1,0 +1,1 @@
+Aum-2KNA test message
